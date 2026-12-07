@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.12](https://github.com/RockefellerArchiveCenter/DACSspace/compare/dacsspace-v0.1.11...dacsspace-v0.1.12) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** Scheduled dependency updates ([c1cc2b8](https://github.com/RockefellerArchiveCenter/DACSspace/commit/c1cc2b8fb987323ebdee8c2bfb39b7c705664194))
+* **deps:** Scheduled dependency updates ([7e6274d](https://github.com/RockefellerArchiveCenter/DACSspace/commit/7e6274d0a7d617880492de36056ef506c494c108))
+
 ## [0.1.11](https://github.com/RockefellerArchiveCenter/DACSspace/compare/dacsspace-v0.1.10...dacsspace-v0.1.11) (2026-11-02)
 
 
